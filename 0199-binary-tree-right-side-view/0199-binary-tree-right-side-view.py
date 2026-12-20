@@ -8,16 +8,17 @@ from collections import deque
 class Solution:
     def rightSideView(self, root: Optional[TreeNode]) -> List[int]:
         q = deque([root])
-        ans = []
+        res = []
         while q:
-            right_side = None
-            q_len = len(q)
-            for _ in range(q_len):
+            len_q = len(q)
+            right_view = None
+            for _ in range(len_q):
                 node = q.popleft()
                 if node:
-                    right_side = node
+                    right_view = node
                     q.append(node.left)
                     q.append(node.right)
-            if right_side:
-                ans.append(right_side.val)
-        return ans
+            if right_view:
+                res.append(right_view.val)
+        return res
+        
