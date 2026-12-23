@@ -713,4 +713,8 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0399-evaluate-division](https://github.com/Gautamcodes24/LeetCode/tree/master/0399-evaluate-division) |
+## Database
+|  |
+| ------- |
+| [0196-delete-duplicate-emails](https://github.com/Gautamcodes24/LeetCode/tree/master/0196-delete-duplicate-emails) |
 <!---LeetCode Topics End-->
