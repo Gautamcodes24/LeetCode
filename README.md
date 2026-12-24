@@ -52,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0150-evaluate-reverse-polish-notation](https://github.com/Gautamcodes24/LeetCode/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0168-excel-sheet-column-title](https://github.com/Gautamcodes24/LeetCode/tree/master/0168-excel-sheet-column-title) |
 | [0202-happy-number](https://github.com/Gautamcodes24/LeetCode/tree/master/0202-happy-number) |
+| [0319-bulb-switcher](https://github.com/Gautamcodes24/LeetCode/tree/master/0319-bulb-switcher) |
 | [1252-cells-with-odd-values-in-a-matrix](https://github.com/Gautamcodes24/LeetCode/tree/master/1252-cells-with-odd-values-in-a-matrix) |
 | [1360-number-of-days-between-two-dates](https://github.com/Gautamcodes24/LeetCode/tree/master/1360-number-of-days-between-two-dates) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/Gautamcodes24/LeetCode/tree/master/1863-sum-of-all-subset-xor-totals) |
@@ -717,4 +718,8 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0196-delete-duplicate-emails](https://github.com/Gautamcodes24/LeetCode/tree/master/0196-delete-duplicate-emails) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Gautamcodes24/LeetCode/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
