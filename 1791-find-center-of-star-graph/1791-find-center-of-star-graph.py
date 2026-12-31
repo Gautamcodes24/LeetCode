@@ -1,4 +1,4 @@
 class Solution:
     def findCenter(self, edges: List[List[int]]) -> int:
-        return list(set(edges[0]) & set(edges[1]))[0]
-        
+        a, b = edges[0]
+        return a if a in edges[1] else b
